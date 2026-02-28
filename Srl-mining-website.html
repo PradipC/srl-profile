@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SRL Mining & Developer Pvt. Ltd.</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+:root{
+    --primary:#0B1F3A;
+    --accent:#F7941D;
+    --light:#F4F6F9;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#ffffff;
+    color:#1a1a1a;
+}
+
+.navbar{
+    background:rgba(11,31,58,0.95);
+    backdrop-filter:blur(10px);
+}
+
+.navbar-brand{
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(11,31,58,0.85),rgba(11,31,58,0.85)),
+    url('https://images.unsplash.com/photo-1581092588429-7e1a29f1e3a4') center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    color:#fff;
+}
+
+.hero h1{
+    font-size:3.5rem;
+    font-weight:800;
+}
+
+.hero p{
+    font-size:1.2rem;
+    opacity:0.9;
+}
+
+.btn-accent{
+    background:var(--accent);
+    border:none;
+    color:#fff;
+    padding:12px 28px;
+    font-weight:600;
+}
+
+.section{
+    padding:100px 0;
+}
+
+.section-title{
+    font-weight:700;
+    margin-bottom:50px;
+}
+
+.card-modern{
+    border:none;
+    border-radius:20px;
+    padding:30px;
+    transition:0.4s;
+    box-shadow:0 10px 40px rgba(0,0,0,0.05);
+    background:#fff;
+}
+
+.card-modern:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 60px rgba(0,0,0,0.1);
+}
+
+.bg-light-section{
+    background:var(--light);
+}
+
+.stats-box{
+    background:var(--primary);
+    color:#fff;
+    border-radius:20px;
+    padding:40px;
+}
+
+footer{
+    background:var(--primary);
+    color:#ccc;
+    padding:50px 0;
+}
+
+footer a{color:#fff;text-decoration:none;}
+
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+<a class="navbar-brand" href="#">SRL MINING</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="#equipment">Equipment</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="row">
+<div class="col-lg-8">
+<h1>Engineering The Future Of Mining & Infrastructure</h1>
+<p>Delivering large-scale drilling, blasting and infrastructure solutions across India with precision, safety and performance.</p>
+<div class="mt-4">
+<a href="#contact" class="btn btn-accent me-3">Get In Touch</a>
+<a href="#projects" class="btn btn-outline-light">View Projects</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="about" class="section">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-lg-6">
+<h2 class="section-title">About SRL Mining</h2>
+<p>SRL Mining & Developer Pvt. Ltd. is a leading Indian mining and infrastructure contractor with over 15 years of operational excellence. We specialize in drilling, blasting, earthwork and heavy civil execution across major national projects.</p>
+<p>With a strong fleet and experienced leadership, we deliver safe, scalable and performance-driven solutions.</p>
+</div>
+<div class="col-lg-6">
+<div class="stats-box text-center">
+<div class="row">
+<div class="col-6 mb-4"><h3>15+</h3><p>Years Experience</p></div>
+<div class="col-6 mb-4"><h3>144</h3><p>Tippers</p></div>
+<div class="col-6"><h3>32</h3><p>Drill Machines</p></div>
+<div class="col-6"><h3>Pan India</h3><p>Operations</p></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="services" class="section bg-light-section">
+<div class="container">
+<h2 class="section-title text-center">Our Core Services</h2>
+<div class="row g-4">
+<div class="col-md-4"><div class="card-modern text-center"><i class="fa-solid fa-industry fa-2x mb-3 text-warning"></i><h5>Drilling & Blasting</h5><p>Advanced blasting techniques ensuring safety and efficiency.</p></div></div>
+<div class="col-md-4"><div class="card-modern text-center"><i class="fa-solid fa-truck fa-2x mb-3 text-warning"></i><h5>Overburden Removal</h5><p>Large scale OB removal with heavy fleet strength.</p></div></div>
+<div class="col-md-4"><div class="card-modern text-center"><i class="fa-solid fa-road fa-2x mb-3 text-warning"></i><h5>Infrastructure Works</h5><p>Road, railway and civil construction execution.</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="projects" class="section">
+<div class="container">
+<h2 class="section-title text-center">Major Projects</h2>
+<div class="row g-4">
+<div class="col-md-4"><div class="card-modern"><h5>South Eastern Coalfields Ltd.</h5><p>Drilling & Blasting at Amgaon, Amra & Mahan OCP.</p></div></div>
+<div class="col-md-4"><div class="card-modern"><h5>GR Infraprojects Ltd.</h5><p>NH-16, Expressways & Earthwork Projects.</p></div></div>
+<div class="col-md-4"><div class="card-modern"><h5>CCL Projects</h5><p>OB Removal & Mining Operations at multiple OCP sites.</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="equipment" class="section bg-light-section">
+<div class="container">
+<h2 class="section-title text-center">Equipment Strength</h2>
+<div class="row text-center g-4">
+<div class="col-md-3"><div class="card-modern"><h5>Excavators</h5><p>29 Units</p></div></div>
+<div class="col-md-3"><div class="card-modern"><h5>Tippers</h5><p>144 Units</p></div></div>
+<div class="col-md-3"><div class="card-modern"><h5>DTH Machines</h5><p>32 Units</p></div></div>
+<div class="col-md-3"><div class="card-modern"><h5>Graders & Dozers</h5><p>19 Units</p></div></div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2 class="section-title text-center">Turnover Growth</h2>
+<canvas id="chart"></canvas>
+</div>
+</section>
+
+<section id="contact" class="section bg-light-section">
+<div class="container">
+<div class="row">
+<div class="col-lg-6">
+<h2 class="section-title">Contact Us</h2>
+<p><strong>Phone:</strong> +91-9977-822-347</p>
+<p><strong>Email:</strong> md.srlmining@gmail.com</p>
+<p><strong>Head Office:</strong> Jaipur, Rajasthan</p>
+</div>
+<div class="col-lg-6">
+<form>
+<input type="text" class="form-control mb-3" placeholder="Your Name">
+<input type="email" class="form-control mb-3" placeholder="Your Email">
+<textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+<button class="btn btn-accent">Send Message</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="text-center">
+<div class="container">
+<p>© 2025 SRL Mining & Developer Pvt. Ltd. All Rights Reserved.</p>
+</div>
+</footer>
+
+<script>
+new Chart(document.getElementById('chart'),{
+ type:'bar',
+ data:{
+ labels:['2018-19','2019-20','2020-21','2021-22','2022-23','2023-24','2024-25'],
+ datasets:[{label:'Turnover (Cr)',data:[13.25,21.12,68.49,47.20,84.99,71.55,70.40]}]
+ }
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
